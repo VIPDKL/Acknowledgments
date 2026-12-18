@@ -1,0 +1,117 @@
+<?php exit;?>
+{
+    "groups": [
+        {
+            "id": "g1",
+            "name": "特别感谢"
+        },
+        {
+            "id": "g2",
+            "name": "贡献者"
+        }
+    ],
+    "members": [
+        {
+            "id": "m1",
+            "group": "g1",
+            "name": "张三",
+            "age": "28",
+            "role": "社区主理人",
+            "organization": "开源互助社区",
+            "location": "广东",
+            "event_date": "2026-11",
+            "tags": "内容策划,社区运营,长期支持",
+            "admin_note": "演示成员，可在后台修改全部资料。",
+            "phone": "13800000000",
+            "email": "zhangsan@example.com",
+            "sms": "13800000000",
+            "avatar": "",
+            "link": "https://example.com",
+            "detail_url": "",
+            "message": "感谢一路以来的支持与鼓励",
+            "bio": "张三长期参与项目策划与社区建设，从最初的内容整理到后来的功能讨论，都给出了细致而真诚的建议。这份简介用于演示长文本：当字数超过后台设定的阈值时，名单卡片只显示摘要，访客可以点击“展开简介”进入独立详情页，阅读完整经历、自定义资料和主页链接，也欢迎继续交流。",
+            "custom_fields": [
+                {
+                    "label": "所在地",
+                    "value": "广东"
+                },
+                {
+                    "label": "贡献方向",
+                    "value": "内容策划与社区运营"
+                }
+            ],
+            "active": true
+        },
+        {
+            "id": "m2",
+            "group": "g1",
+            "name": "李四",
+            "age": "",
+            "role": "体验顾问",
+            "organization": "",
+            "location": "",
+            "event_date": "",
+            "tags": "产品体验,建议反馈",
+            "admin_note": "",
+            "phone": "",
+            "email": "",
+            "sms": "",
+            "avatar": "",
+            "link": "",
+            "detail_url": "",
+            "message": "提供了大量宝贵建议",
+            "bio": "关注产品体验，持续提供改进建议。",
+            "custom_fields": [],
+            "active": true
+        },
+        {
+            "id": "m3",
+            "group": "g2",
+            "name": "王五",
+            "age": "31",
+            "role": "测试志愿者",
+            "organization": "兼容性小组",
+            "location": "广西",
+            "event_date": "2026-11",
+            "tags": "移动端,触屏测试",
+            "admin_note": "",
+            "phone": "",
+            "email": "",
+            "sms": "",
+            "avatar": "",
+            "link": "",
+            "detail_url": "",
+            "message": "参与测试与反馈",
+            "bio": "参与多轮功能测试，反馈了多个移动端细节问题。",
+            "custom_fields": [
+                {
+                    "label": "擅长领域",
+                    "value": "兼容性与触屏测试"
+                }
+            ],
+            "active": true
+        },
+        {
+            "id": "m4",
+            "group": "g2",
+            "name": "赵六",
+            "age": "",
+            "role": "文档协作者",
+            "organization": "",
+            "location": "",
+            "event_date": "",
+            "tags": "",
+            "admin_note": "",
+            "phone": "",
+            "email": "",
+            "sms": "",
+            "avatar": "",
+            "link": "",
+            "detail_url": "",
+            "message": "帮助完善文档",
+            "bio": "",
+            "custom_fields": [],
+            "active": true
+        }
+    ]
+}

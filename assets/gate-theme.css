@@ -1,0 +1,243 @@
+/* ALTCHA 3.6.0 (MIT) is bundled locally. Its web component is themed here
+   through public CSS custom properties, without rewriting library internals. */
+.altcha-host {
+  width: 100%;
+  margin: 2px 0 0;
+  text-align: left;
+}
+
+.altcha-host altcha-widget {
+  display: block;
+  width: 100%;  --altcha-color-base: #f9f7f2;
+  --altcha-color-base-content: #292c28;
+  --altcha-color-neutral: #d3cdc1;
+  --altcha-color-neutral-content: #77746c;
+  --altcha-color-primary: #9a6a3f;
+  --altcha-color-primary-content: #ffffff;
+  --altcha-color-success: #47624c;
+  --altcha-color-success-content: #ffffff;
+  --altcha-color-error: #a04437;
+  --altcha-color-error-content: #ffffff;
+  --altcha-border-color: #d3cdc1;
+  --altcha-border-width: 1px;
+  --altcha-border-radius: 1px;
+  --altcha-checkbox-border-radius: 1px;
+  --altcha-checkbox-border-color: #b8afa0;
+  --altcha-checkbox-size: 23px;
+  --altcha-max-width: 100%;
+  --altcha-padding: 13px 14px;
+  --altcha-shadow: none;
+  --altcha-success-color: #47624c;
+}
+
+.altcha-host .altcha-main {
+  width: 100% !important;
+  max-width: 100% !important;
+}
+
+.gate-card .altcha-note {
+  margin: 13px 0 0;  padding-top: 11px;
+  border-top: 1px solid #e2ddd3;
+  color: #8a857b;
+  font-family: Arial, sans-serif;
+  font-size: 10px;
+  line-height: 1.7;
+  letter-spacing: .4px;
+}
+
+.gate-card .altcha-note span {
+  color: #9a6a3f;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.gate-link {
+  color: #8b6040;
+}
+
+.gate-link:hover {
+  color: #6f492e;
+}
+
+.altcha-noscript {
+  margin: 10px 0 0;
+  font-size: 12px;
+  color: #a04437;
+}
+
+.gocaptcha-wrap {
+  width: 100%;
+  margin: 2px 0 0;
+  text-align: center;
+}
+
+.gocaptcha-wrap .go-captcha {
+  --go-captcha-theme-text-color: #292c28;
+  --go-captcha-theme-bg-color: #f9f7f2;
+  --go-captcha-theme-btn-color: #ffffff;
+  --go-captcha-theme-btn-bg-color: #9a6a3f;
+  --go-captcha-theme-btn-disabled-color: #c1a58c;
+  --go-captcha-theme-btn-border-color: #9a6a3f;
+  --go-captcha-theme-active-color: #80532f;
+  --go-captcha-theme-border-color: #d3cdc1;
+  --go-captcha-theme-icon-color: #55564f;
+  --go-captcha-theme-drag-bar-color: #e0d9cd;
+  --go-captcha-theme-drag-bg-color: #9a6a3f;
+  --go-captcha-theme-drag-icon-color: #ffffff;
+  --go-captcha-theme-round-color: #ddd6c9;
+  --go-captcha-theme-loading-icon-color: #9a6a3f;
+  --go-captcha-theme-body-bg-color: #292c28;
+  --go-captcha-theme-dot-color: #d9c3ad;
+  --go-captcha-theme-dot-bg-color: #9a6a3f;
+  --go-captcha-theme-dot-border-color: #f9f7f2;
+  --go-captcha-theme-default-color: #9a6a3f;
+  --go-captcha-theme-default-bg-color: #f2ece3;
+  --go-captcha-theme-default-border-color: #9a6a3f;
+  --go-captcha-theme-error-color: #a04437;
+  --go-captcha-theme-error-bg-color: #fbf0ee;
+  --go-captcha-theme-error-border-color: #b85b4d;
+  --go-captcha-theme-success-color: #47624c;
+  --go-captcha-theme-success-bg-color: #f0f5f0;
+  --go-captcha-theme-success-border-color: #6f8c74;
+  display: inline-block;
+  text-align: left;
+}
+
+.gocaptcha-wrap .gc-wrapper {
+  padding: 8px !important;
+  border-radius: 1px !important;
+  box-shadow: none !important;
+}
+
+.gocaptcha-wrap .gc-header {
+  height: 30px !important;
+  font-size: 12px !important;
+  letter-spacing: .5px;
+}
+
+.gate-card .gocaptcha-note {
+  margin: 12px 0 0;
+  padding-top: 10px;
+  border-top: 1px solid #e2ddd3;
+  color: #8a857b;
+  font-family: Arial, sans-serif;
+  font-size: 10px;
+  line-height: 1.7;
+  letter-spacing: .4px;
+}
+
+.gocaptcha-note span {
+  color: #9a6a3f;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+html.theme-dark .gocaptcha-wrap .go-captcha {
+  --go-captcha-theme-text-color: #ece9e1;
+  --go-captcha-theme-bg-color: #222724;
+  --go-captcha-theme-btn-bg-color: #b6865a;
+  --go-captcha-theme-btn-disabled-color: #7f6954;
+  --go-captcha-theme-btn-border-color: #b6865a;
+  --go-captcha-theme-active-color: #d0a176;
+  --go-captcha-theme-border-color: #3b403b;
+  --go-captcha-theme-icon-color: #c6c4ba;
+  --go-captcha-theme-drag-bar-color: #3b403b;
+  --go-captcha-theme-drag-bg-color: #b6865a;
+  --go-captcha-theme-round-color: #343a36;
+  --go-captcha-theme-dot-color: #5d554b;
+  --go-captcha-theme-dot-bg-color: #b6865a;
+  --go-captcha-theme-dot-border-color: #222724;
+  --go-captcha-theme-default-bg-color: #2e332f;
+  --go-captcha-theme-error-bg-color: #3a2926;
+  --go-captcha-theme-success-bg-color: #26342a;
+}
+
+html.theme-dark .gocaptcha-note {
+  border-top-color: #343a36;
+  color: #aaa99f;
+}
+
+html.theme-dark .gocaptcha-note span {
+  color: #c19a74;
+}
+
+html.theme-dark .altcha-host altcha-widget {
+  --altcha-color-base: #222724;
+  --altcha-color-base-content: #ece9e1;
+  --altcha-color-neutral: #444943;
+  --altcha-color-neutral-content: #aaa99f;
+  --altcha-color-primary: #b6865a;
+  --altcha-color-primary-content: #ffffff;
+  --altcha-color-success: #80a589;
+  --altcha-color-success-content: #18201a;
+  --altcha-color-error: #c97568;
+  --altcha-color-error-content: #ffffff;
+  --altcha-border-color: #3b403b;
+  --altcha-checkbox-border-color: #5c625b;
+  --altcha-success-color: #80a589;
+}
+
+html.theme-dark .altcha-note {
+  border-top-color: #343a36;
+  color: #aaa99f;
+}
+
+html.theme-dark .gate-link {
+  color: #c19a74;
+}
+
+html.theme-dark .gate-link:hover {
+  color: #ddb68f;
+}
+
+html.theme-dark .gate {
+  background: #151815;
+}
+
+html.theme-dark .gate-card {
+  background: #1d211f;
+  border-color: #343a36;
+  color: #ece9e1;
+}
+
+html.theme-dark .gate-card > p,
+html.theme-dark .gate-msg,
+html.theme-dark .pow-status {
+  color: #aaa99f;
+}
+
+html.theme-dark .gate-kicker {
+  color: #8f8a80;
+}
+
+@media (max-width: 480px) {
+  .altcha-host altcha-widget {
+    --altcha-padding: 12px 12px;
+    --altcha-checkbox-size: 24px;
+  }
+
+  .gate-card .altcha-note,
+  .gocaptcha-note {
+    font-size: 9px;
+  }
+
+  .gate-card .gocaptcha-note {
+    font-size: 9px;
+    line-height: 1.6;
+  }
+}
+
+@media (max-width: 360px) {
+  .gate {
+    padding: 8px;
+  }
+
+  .gate-card {
+    max-width: calc(100vw - 16px);
+    padding: 22px 8px;
+  }
+
+  .gocaptcha-wrap .gc-wrapper {
+    padding: 6px !important;
+  }
+}
